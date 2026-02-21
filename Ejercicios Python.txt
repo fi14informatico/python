@@ -1,0 +1,26 @@
+Escriba un programa que pida el peso (en kilogramos) y la altura (en metros) de una persona y que calcule su índice de masa corporal (IMC), con un decimal.
+Se recuerda que el imc se calcula con la fórmula imc = peso / altura 2c = peso / altura 2
+
+
+Kg = int(input("Indique su peso: ")
+Altura = int(input("Indique su altura en metros: ")
+
+imc = peso/altura**2
+
+print(f"Tu índice de masa corporal es de {imc}")
+
+
+
+
+Escriba un programa que pida una distancia en pies y pulgadas y que escriba esa distancia en centímetros.
+Se recuerda que un pie son doce pulgadas y una pulgada son 2,54 cm.
+
+
+Distpies = int(input("Indica la distancia en pies")
+Distpulgadas = int(input("Indica la distancia en pulgadas")
+
+Distanciapies = Distpies * 12
+Distanciapulgadas =(Distpies + Distpulgadas) * 2,54
+
+print(f"La distancia es pies es{Distpies}cm)
+print(f"La distancia en pulgadas es {Distpulgadas}cm)

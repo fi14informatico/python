@@ -1,0 +1,14 @@
+'''Realizar un programa que calcule la media de un conjunto de elementos
+- La media se realiza en una funcion que se se le pase el numero de elementos que lee y calcule la media que el usuario pase'''
+
+def media(num_el):
+    c = 0
+    for i in range(num_el):
+        x = int(input("Introduce el valor: "))
+        c = c + x
+        media_v = c/num_el
+    except ValueError:
+        print("No es un valor válido")
+        return media_v
+
+'''Programa principal'''
